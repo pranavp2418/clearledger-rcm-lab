@@ -33,4 +33,4 @@ Go-live plan (simulated): confirm synthetic test data, validate baseline configu
 No real patient or financial data, EDI files, authentication, payer integrations, multi-user backend, HIPAA compliance claim, or production Epic experience. LocalStorage is for demo convenience; never enter PHI. Revenue cycle terminology is used for educational purposes only.
 
 
-Live demo: https://clearledger-rcm-lab-resnesmee.vercel.app
+Live demo: https://clearledger-rcm-lab.vercel.app
